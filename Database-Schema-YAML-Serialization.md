@@ -38,7 +38,7 @@ todo:
         not_null: true
     category:
         type: string
-        references: categories(name)
+        references: category(name)
 
 category:
     name:
