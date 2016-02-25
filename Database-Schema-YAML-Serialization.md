@@ -3,7 +3,7 @@ A standard YAML Database schema file has the following layout:
 
 ```yaml
 ---
-model_name_in_plural_form:
+model_name_in_underscored_singular_form:
     field_name:
         type: data_type
         primary_key: boolean
@@ -29,7 +29,7 @@ another_model_name:
 ## Sample schema ##
 ```yaml
 ---
-todos:
+todo:
     id:
         type: integer
         primary_key: true 
@@ -40,7 +40,7 @@ todos:
         type: string
         references: categories(name)
 
-categories:
+category:
     name:
         type: string
     color:
@@ -55,6 +55,7 @@ categories:
 * **Never** use tabs to indent, it's outlawed. Use **4 spaces** to indent your YAML files
 * Use `.yaml` file extension as far as you can
 * Always begin a YAML file with `---` and end with `...`
+* Use **singular** model/table names
 * Foreign keys must have the same data type as the field it references
 * Primary keys and Unique keys are automatically not null
 * Integer primary keys auto-increments
