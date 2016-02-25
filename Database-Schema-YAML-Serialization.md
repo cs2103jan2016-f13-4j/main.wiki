@@ -53,6 +53,7 @@ categories:
 ## Gotchas ##
 
 * **Never** use tabs to indent, it's outlawed. Use **4 spaces** to indent your YAML files
+* Use `.yaml` file extension as far as you can
 * Always begin a YAML file with `---` and end with `...`
 * Foreign keys must have the same data type as the field it references
 * Primary keys and Unique keys are automatically not null
